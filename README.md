@@ -1,3 +1,6 @@
+# vp-enterprises-ecommerce
+A mobile accessories e-commerce website built using React.js, JavaScript, Bootstrap and CSS.
+
 # React + Vite
 
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
