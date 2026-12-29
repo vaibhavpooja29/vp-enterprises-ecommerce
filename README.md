@@ -73,3 +73,6 @@ npm run dev
 **Pooja Farakte**
 
 GitHub: https://github.com/vaibhavpooja29
+## Website Preview
+
+![V.P. Enterprises Homepage](screenshots/homepage.png)
