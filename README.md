@@ -74,4 +74,4 @@ npm run dev
 
 GitHub: https://github.com/vaibhavpooja29
 ## Website Preview
-(https://github.com/vaibhavpooja29/vp-enterprises-ecommerce/blob/main/D%3A%5Cpractice%5CREACT%5Cmy-online-store%5Cscreenshots%5Chomepage.png)
+
