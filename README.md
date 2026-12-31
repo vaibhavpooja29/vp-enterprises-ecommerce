@@ -76,4 +76,4 @@ GitHub: https://github.com/vaibhavpooja29
 ## Website Preview
 
 
-![V.P. Enterprises Homepage].(./src/homepage.png)
+homepage.png
