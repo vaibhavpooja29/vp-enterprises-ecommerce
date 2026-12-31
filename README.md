@@ -74,4 +74,6 @@ npm run dev
 
 GitHub: https://github.com/vaibhavpooja29
 ## Website Preview
-https://github.com/vaibhavpooja29/vp-enterprises-ecommerce/blob/main/homepage.png
+## Website Preview
+
+![V.P. Enterprises Homepage](./src/homepage.png)
