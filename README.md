@@ -75,5 +75,4 @@ npm run dev
 GitHub: https://github.com/vaibhavpooja29
 ## Website Preview
 
-
-homepage.png
+![V.P. Enterprises Homepage](./homepage.png)
